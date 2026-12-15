@@ -13,6 +13,7 @@ Replay Analysis · Mod & Content Pack Ecosystem · Cross-Platform · Online Serv
 [![Forge Market](https://img.shields.io/badge/Forge%20Market-forge.hiynet.com-E9546B?style=flat-square)](https://forge.hiynet.com)
 [![Replay Web](https://img.shields.io/badge/Replay%20Web-replay.astralparty.org-3B82F6?style=flat-square)](https://replay.astralparty.org)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/SZaYSwGX94)
+[![Telegram](https://img.shields.io/badge/Telegram-Join%20Group-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+w2DlSFq8qdg1NjRl)
 [![QQ Channel](https://img.shields.io/badge/QQ%20Channel-Join-12B7F5?style=flat-square)](https://pd.qq.com/s/0jt9c30c1p)
 [![License](https://img.shields.io/badge/license-AGPL--3.0%20%2F%20MIT-555?style=flat-square)](#license--disclaimer)
 
@@ -80,6 +81,7 @@ dotnet tool install -g apcsm
 ## Community & Feedback
 
 - **Discord**: [discord.gg/SZaYSwGX94](https://discord.gg/SZaYSwGX94)
+- **Telegram**: [Join group](https://t.me/+w2DlSFq8qdg1NjRl)
 - **QQ Channel**: [Join here](https://pd.qq.com/s/0jt9c30c1p)
 - **QQ Groups**: `1132381330` / `1078464597`
 

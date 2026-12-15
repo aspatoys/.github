@@ -13,6 +13,7 @@
 [![Forge Market](https://img.shields.io/badge/Forge%20市场-forge.hiynet.com-E9546B?style=flat-square)](https://forge.hiynet.com)
 [![Replay Web](https://img.shields.io/badge/在线复盘-replay.astralparty.org-3B82F6?style=flat-square)](https://replay.astralparty.org)
 [![Discord](https://img.shields.io/badge/Discord-加入社区-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/SZaYSwGX94)
+[![Telegram](https://img.shields.io/badge/Telegram-加入群聊-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+w2DlSFq8qdg1NjRl)
 [![QQ 频道](https://img.shields.io/badge/QQ%20频道-点击加入-12B7F5?style=flat-square)](https://pd.qq.com/s/0jt9c30c1p)
 [![License](https://img.shields.io/badge/license-AGPL--3.0%20%2F%20MIT-555?style=flat-square)](#许可协议与声明)
 
@@ -82,6 +83,7 @@ dotnet tool install -g apcsm
 - **QQ 群**：**1132381330** / **1078464597**
 - **QQ 频道**：[点击加入](https://pd.qq.com/s/0jt9c30c1p)
 - **Discord**：[discord.gg/SZaYSwGX94](https://discord.gg/SZaYSwGX94)
+- **Telegram**：[加入群聊](https://t.me/+w2DlSFq8qdg1NjRl)
 
 ## 许可协议与声明
 
