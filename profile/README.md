@@ -79,8 +79,7 @@ dotnet tool install -g apcsm
 
 ## 交流与反馈
 
-- **综合交流 / PC 反馈**：企鹅群 **1132381330**
-- **Android 版反馈**：企鹅群 **1078464597**
+- **QQ 群**：**1132381330** / **1078464597**
 - **QQ 频道**：[点击加入](https://pd.qq.com/s/0jt9c30c1p)
 - **Discord**：[discord.gg/SZaYSwGX94](https://discord.gg/SZaYSwGX94)
 
