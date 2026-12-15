@@ -4,6 +4,8 @@
 
 # Astral Party Toys
 
+**简体中文** · [English](https://github.com/aspatoys/.github/blob/main/profile/README.en.md)
+
 **《吉星派对 / Astral Party》跨平台开源工具箱、模组加载器与社区生态**
 
 回放复盘 · 模组与内容包生态 · 跨平台支持 · 在线服务
@@ -14,7 +16,7 @@
 [![QQ 频道](https://img.shields.io/badge/QQ%20频道-点击加入-12B7F5?style=flat-square)](https://pd.qq.com/s/0jt9c30c1p)
 [![License](https://img.shields.io/badge/license-AGPL--3.0%20%2F%20MIT-555?style=flat-square)](#许可协议与声明)
 
-[Windows 桌面版](https://github.com/higashitaniyume/AstralParty.Toys/releases/latest) · [Android 版](https://github.com/aspatoys/AstralParty.Toys.Android/releases/latest) · [CesiumLoader](https://github.com/higashitaniyume/CesiumLoader) · [Forge 资源市场](https://forge.hiynet.com) · [在线回放复盘](https://replay.astralparty.org)
+[Windows 桌面版](https://github.com/higashitaniyume/AstralParty.Toys/releases/latest) · [CesiumLoader](https://github.com/higashitaniyume/CesiumLoader) · [Android 版](https://github.com/aspatoys/AstralParty.Toys.Android/releases/latest) · [Forge 资源市场](https://forge.hiynet.com) · [在线回放复盘](https://replay.astralparty.org)
 
 </div>
 
@@ -22,9 +24,16 @@
 
 ## 简介
 
-**Astral Party Toys (`aspatoys`)** 是围绕《吉星派对 / Astral Party》构建的开源工具与模组生态组织，覆盖 **Windows、Android、iOS、Linux 与 Web**，提供从对局回放复盘、角色与卡面内容包创作、模组加载与分发，到 PVE 观战查询的完整工具链。
+**Astral Party Toys (`aspatoys`)** 是围绕《吉星派对 / Astral Party》构建的开源工具与模组生态，覆盖 **Windows、Android、iOS、Linux 与 Web**，提供从对局回放复盘、角色与卡面内容包创作、模组加载与分发，到 PVE 观战查询的完整工具链。
 
-## 组织仓库
+## 核心项目
+
+| 项目 | 平台 / 技术栈 | 说明 |
+| --- | --- | --- |
+| [**AstralParty.Toys**](https://github.com/higashitaniyume/AstralParty.Toys) | Windows x64 · .NET 8 / React 19 | Windows 全功能桌面工具箱：回放库与帧级复盘、Content Patcher 工作台、模组方案与资源市场、移动设备管理、游戏多开、变速与存储清理 |
+| [**CesiumLoader**](https://github.com/higashitaniyume/CesiumLoader) | Windows / Mobile · C++ / .NET Standard 2.0 | 面向 Unity IL2CPP + HybridCLR 的模组加载器与开发 SDK，内置数十款实用模组，配套 Roslyn 分析器与 `apcsm` CLI |
+
+## 组织仓库与多端生态
 
 | 仓库 | 平台 / 技术栈 | 说明 |
 | --- | --- | --- |
@@ -33,16 +42,7 @@
 | [**AstralPartySpectator**](https://github.com/aspatoys/AstralPartySpectator) | Docker · .NET 10 / Next.js 16 | 官方 PVE 观战查手牌服务：提供公共查手牌网页、兼容 `HandViewerMod` 的 `/query` 接口以及管理端看板 |
 | [**replayweb**](https://github.com/aspatoys/replayweb) | Web · Next.js / Cloudflare Workers | 在线回放复盘网站源码，部署于 [replay.astralparty.org](https://replay.astralparty.org)，支持浏览器内直接解析并查看对局数据 |
 | [**AstralParty.Toys.iOS**](https://github.com/aspatoys/AstralParty.Toys.iOS) | iOS · Python (`house_arrest`) | 免越狱、免砸壳、免重签名的 iOS 模组加载原理实现；日常安装请直接使用 Windows 版工具箱的「移动设备」功能 |
-
-## 核心关联项目
-
-除组织内仓库外，以下核心桌面端、加载器与社区项目共同构成 Astral Party Toys 生态：
-
-| 项目 | 平台 / 技术栈 | 说明 |
-| --- | --- | --- |
-| [**higashitaniyume/AstralParty.Toys**](https://github.com/higashitaniyume/AstralParty.Toys) | Windows x64 · .NET 8 / React 19 | Windows 全功能桌面工具箱：回放库与帧级复盘、Content Patcher 工作台、模组方案与资源市场、移动设备管理、游戏多开、变速与存储清理 |
-| [**higashitaniyume/CesiumLoader**](https://github.com/higashitaniyume/CesiumLoader) | Windows / Mobile · C++ / .NET Standard 2.0 | 面向 Unity IL2CPP + HybridCLR 的模组加载器与开发 SDK，内置数十款实用模组，配套 Roslyn 分析器与 `apcsm` CLI |
-| [**ParticleG/AstralParty.Toys.Linux**](https://github.com/ParticleG/AstralParty.Toys.Linux) | Linux（实验性） | 社区维护的原生 Linux 版工具箱，提供 Steam / Proton 检测、游戏启动与 CesiumLoader 管理 |
+| [**AstralParty.Toys.Linux**](https://github.com/ParticleG/AstralParty.Toys.Linux) | Linux（实验性） | 社区维护的原生 Linux 版工具箱，提供 Steam / Proton 检测、游戏启动与 CesiumLoader 管理 |
 
 ## 在线服务
 
