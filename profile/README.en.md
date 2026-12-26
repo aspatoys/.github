@@ -83,7 +83,7 @@ dotnet tool install -g apcsm
 - **Discord**: [discord.gg/SZaYSwGX94](https://discord.gg/SZaYSwGX94)
 - **Telegram**: [Join group](https://t.me/+w2DlSFq8qdg1NjRl)
 - **QQ Channel**: [Join here](https://pd.qq.com/s/0jt9c30c1p)
-- **QQ Groups**: `1132381330` / `1078464597`
+- **QQ Groups**: `1071939984` (Primary) / `1132381330` / `1078464597`
 
 ## License & Disclaimer
 

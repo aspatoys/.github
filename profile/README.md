@@ -80,7 +80,7 @@ dotnet tool install -g apcsm
 
 ## 交流与反馈
 
-- **QQ 群**：**1132381330** / **1078464597**
+- **QQ 群**：**1071939984**（三群，主群） / **1132381330**（二群） / **1078464597**（一群）
 - **QQ 频道**：[点击加入](https://pd.qq.com/s/0jt9c30c1p)
 - **Discord**：[discord.gg/SZaYSwGX94](https://discord.gg/SZaYSwGX94)
 - **Telegram**：[加入群聊](https://t.me/+w2DlSFq8qdg1NjRl)
