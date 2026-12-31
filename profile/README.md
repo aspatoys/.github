@@ -17,7 +17,7 @@
 [![QQ 频道](https://img.shields.io/badge/QQ%20频道-点击加入-12B7F5?style=flat-square)](https://pd.qq.com/s/0jt9c30c1p)
 [![License](https://img.shields.io/badge/license-AGPL--3.0%20%2F%20MIT-555?style=flat-square)](#许可协议与声明)
 
-[Windows 桌面版](https://github.com/higashitaniyume/AstralParty.Toys/releases/latest) · [CesiumLoader](https://github.com/higashitaniyume/CesiumLoader) · [Android 版](https://github.com/aspatoys/AstralParty.Toys.Android/releases/latest) · [Forge 资源市场](https://forge.hiynet.com) · [在线回放复盘](https://replay.astralparty.org)
+[Windows 桌面版](https://github.com/aspatoys/AstralParty.Toys/releases/latest) · [CesiumLoader](https://github.com/aspatoys/CesiumLoader) · [Android 版](https://github.com/aspatoys/AstralParty.Toys.Android/releases/latest) · [Forge 资源市场](https://forge.hiynet.com) · [在线回放复盘](https://replay.astralparty.org)
 
 </div>
 
@@ -31,8 +31,8 @@
 
 | 项目 | 平台 / 技术栈 | 说明 |
 | --- | --- | --- |
-| [**AstralParty.Toys**](https://github.com/higashitaniyume/AstralParty.Toys) | Windows x64 · .NET 8 / React 19 | Windows 全功能桌面工具箱：回放库与帧级复盘、Content Patcher 工作台、模组方案与资源市场、移动设备管理、游戏多开、变速与存储清理 |
-| [**CesiumLoader**](https://github.com/higashitaniyume/CesiumLoader) | Windows / Mobile · C++ / .NET Standard 2.0 | 面向 Unity IL2CPP + HybridCLR 的模组加载器与开发 SDK，内置数十款实用模组，配套 Roslyn 分析器与 `apcsm` CLI |
+| [**AstralParty.Toys**](https://github.com/aspatoys/AstralParty.Toys) | Windows x64 · .NET 8 / React 19 | Windows 全功能桌面工具箱：回放库与帧级复盘、Content Patcher 工作台、模组方案与资源市场、移动设备管理、游戏多开、变速与存储清理 |
+| [**CesiumLoader**](https://github.com/aspatoys/CesiumLoader) | Windows / Mobile · C++ / .NET Standard 2.0 | 面向 Unity IL2CPP + HybridCLR 的模组加载器与开发 SDK，内置数十款实用模组，配套 Roslyn 分析器与 `apcsm` CLI |
 
 ## 组织仓库与多端生态
 
@@ -60,7 +60,7 @@
 winget install Hiynet.AstralParty.Toys
 ```
 
-或前往 [AstralParty.Toys Releases](https://github.com/higashitaniyume/AstralParty.Toys/releases/latest) 手动下载安装包 / 便携版。
+或前往 [AstralParty.Toys Releases](https://github.com/aspatoys/AstralParty.Toys/releases/latest) 手动下载安装包 / 便携版。
 
 ### Android 移动端
 
@@ -72,7 +72,7 @@ winget install Hiynet.AstralParty.Toys
 
 ### 模组开发
 
-安装 CesiumLoader CLI 工具并参考 [SDK 文档](https://github.com/higashitaniyume/CesiumLoader/blob/master/docs/SDK-Overview.md)：
+安装 CesiumLoader CLI 工具并参考 [SDK 文档](https://github.com/aspatoys/CesiumLoader/blob/master/docs/SDK-Overview.md)：
 
 ```powershell
 dotnet tool install -g apcsm

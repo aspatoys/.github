@@ -17,7 +17,7 @@ Replay Analysis · Mod & Content Pack Ecosystem · Cross-Platform · Online Serv
 [![QQ Channel](https://img.shields.io/badge/QQ%20Channel-Join-12B7F5?style=flat-square)](https://pd.qq.com/s/0jt9c30c1p)
 [![License](https://img.shields.io/badge/license-AGPL--3.0%20%2F%20MIT-555?style=flat-square)](#license--disclaimer)
 
-[Windows App](https://github.com/higashitaniyume/AstralParty.Toys/releases/latest) · [CesiumLoader](https://github.com/higashitaniyume/CesiumLoader) · [Android App](https://github.com/aspatoys/AstralParty.Toys.Android/releases/latest) · [Forge Marketplace](https://forge.hiynet.com) · [Online Replay Inspector](https://replay.astralparty.org)
+[Windows App](https://github.com/aspatoys/AstralParty.Toys/releases/latest) · [CesiumLoader](https://github.com/aspatoys/CesiumLoader) · [Android App](https://github.com/aspatoys/AstralParty.Toys.Android/releases/latest) · [Forge Marketplace](https://forge.hiynet.com) · [Online Replay Inspector](https://replay.astralparty.org)
 
 </div>
 
@@ -31,8 +31,8 @@ Replay Analysis · Mod & Content Pack Ecosystem · Cross-Platform · Online Serv
 
 | Project | Platform / Stack | Description |
 | --- | --- | --- |
-| [**AstralParty.Toys**](https://github.com/higashitaniyume/AstralParty.Toys) | Windows x64 · .NET 8 / React 19 | Full-featured Windows desktop toolkit: replay library & frame-level analysis, Content Patcher studio, mod profiles & marketplace, mobile device deployment, multi-profile launching, speed control, and storage cleanup |
-| [**CesiumLoader**](https://github.com/higashitaniyume/CesiumLoader) | Windows / Mobile · C++ / .NET Standard 2.0 | Mod loader and SDK for Unity IL2CPP + HybridCLR, bundled with dozens of built-in mods, Roslyn analyzers, and the `apcsm` CLI |
+| [**AstralParty.Toys**](https://github.com/aspatoys/AstralParty.Toys) | Windows x64 · .NET 8 / React 19 | Full-featured Windows desktop toolkit: replay library & frame-level analysis, Content Patcher studio, mod profiles & marketplace, mobile device deployment, multi-profile launching, speed control, and storage cleanup |
+| [**CesiumLoader**](https://github.com/aspatoys/CesiumLoader) | Windows / Mobile · C++ / .NET Standard 2.0 | Mod loader and SDK for Unity IL2CPP + HybridCLR, bundled with dozens of built-in mods, Roslyn analyzers, and the `apcsm` CLI |
 
 ## Organization & Ecosystem Repositories
 
@@ -60,7 +60,7 @@ Replay Analysis · Mod & Content Pack Ecosystem · Cross-Platform · Online Serv
 winget install Hiynet.AstralParty.Toys
 ```
 
-Or download an installer / portable package manually from [AstralParty.Toys Releases](https://github.com/higashitaniyume/AstralParty.Toys/releases/latest).
+Or download an installer / portable package manually from [AstralParty.Toys Releases](https://github.com/aspatoys/AstralParty.Toys/releases/latest).
 
 ### Android
 
@@ -72,7 +72,7 @@ Connect your iPhone or iPad to a Windows PC via USB and tap **Trust This Compute
 
 ### Mod Development
 
-Install the CesiumLoader CLI and check the [SDK Overview](https://github.com/higashitaniyume/CesiumLoader/blob/master/docs/SDK-Overview.md):
+Install the CesiumLoader CLI and check the [SDK Overview](https://github.com/aspatoys/CesiumLoader/blob/master/docs/SDK-Overview.md):
 
 ```powershell
 dotnet tool install -g apcsm
